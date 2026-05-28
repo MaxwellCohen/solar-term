@@ -1,18 +1,31 @@
 # solar-term
 
-Run this Lakebed capsule:
+A Lakebed app showing the current Chinese solar term (节气) of the traditional lunisolar calendar, with descriptions of all twenty-four terms.
+
+## Run locally
 
 ```sh
 npx lakebed dev
 ```
 
-The starter app includes two client routes:
+Open the URL printed in the terminal (usually http://localhost:3000).
 
-- `/`: the todo list.
-- `/status`: a page that calls the `GET /api/status` endpoint.
+## Routes
 
-You can also call the endpoint directly:
+- `/` — today's solar term with description and progress toward the next term
+- `/terms` — all 24 terms grouped by season
+- `/terms/:id` — detail for a single term
+
+## Health check
 
 ```sh
-curl http://localhost:3000/api/status
+curl http://localhost:3000/api/health
 ```
+
+## Deploy
+
+```sh
+npx lakebed deploy
+```
+
+Term start times are precomputed (2020–2036) from solar ecliptic longitude. Times are shown in China Standard Time (Asia/Shanghai).
