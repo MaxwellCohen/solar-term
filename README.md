@@ -22,6 +22,15 @@ Open the URL printed in the terminal (usually http://localhost:3000).
 curl http://localhost:3000/api/health
 ```
 
+## Install on your phone (PWA)
+
+After deploying (or while running `npx lakebed dev` on your LAN), open the app in Chrome or Safari:
+
+- **Android (Chrome):** Menu → **Install app** or **Add to Home screen**
+- **iPhone (Safari):** Share → **Add to Home Screen**
+
+The app runs fullscreen with its own icon and caches pages for faster repeat visits.
+
 ## Deploy
 
 ```sh

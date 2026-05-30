@@ -1,4 +1,5 @@
 import { Link, Route, Router, Routes } from "lakebed/client";
+import { PWA_BOOTSTRAP } from "./pwaBootstrap";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { useTheme } from "./hooks/useTheme";
 import { HomePage } from "./pages/HomePage";
@@ -105,6 +106,7 @@ export function App() {
   return (
     <Router>
       <script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP }} />
+      <script dangerouslySetInnerHTML={{ __html: PWA_BOOTSTRAP }} />
       <style dangerouslySetInnerHTML={{ __html: GLOBAL_STYLES }} />
       <Layout>
         <Routes>
